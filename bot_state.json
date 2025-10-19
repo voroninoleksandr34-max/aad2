@@ -1,0 +1,123 @@
+{
+  "BNBUSDT": {
+    "side": "SHORT",
+    "current_quantity": 0.09,
+    "entry_price": 1086.794444445,
+    "sl_price": 1106.53,
+    "tp1_price": 1074.1058344455,
+    "initial_sl_price": 1100.8928999999998,
+    "initial_quantity": 0.04,
+    "state": "initial",
+    "entry_timestamp": 1760816429.882966,
+    "meta": {
+      "scaling_plan": {
+        "max_adds": 5,
+        "adds_done": 1,
+        "qty_fractions": [
+          0.35,
+          0.25,
+          0.2,
+          0.12,
+          0.08
+        ],
+        "levels": [
+          1088.64,
+          1090.56,
+          1092.47,
+          1095.03,
+          1097.58
+        ],
+        "next_add_price": 1090.56,
+        "paused_until": 1760817374.591189
+      },
+      "sl_order_id": 78647167776,
+      "unrealized_pnl": -1.42862168
+    },
+    "symbol": "BNBUSDT",
+    "amount": 0.09,
+    "initial_amount": 0.04,
+    "sl_order_id": 78647167776,
+    "tp1_order_id": null,
+    "tp2_order_id": null
+  },
+  "BCHUSDT": {
+    "side": "SHORT",
+    "current_quantity": 0.054,
+    "entry_price": 465.02,
+    "sl_price": 469.47,
+    "tp1_price": 462.36,
+    "initial_sl_price": 469.47,
+    "initial_quantity": 0.054,
+    "state": "initial",
+    "entry_timestamp": 1760822039.7770374,
+    "meta": {
+      "sl_order_id": 36039293328,
+      "tp1_order_id": null,
+      "scaling_plan": {
+        "max_adds": 5,
+        "adds_done": 0,
+        "qty_fractions": [
+          0.35,
+          0.25,
+          0.2,
+          0.12,
+          0.08
+        ],
+        "levels": [
+          465.7,
+          466.2,
+          466.7,
+          467.38,
+          468.05
+        ],
+        "next_add_price": 465.7
+      }
+    },
+    "symbol": "BCHUSDT",
+    "amount": 0.054,
+    "initial_amount": 0.054,
+    "sl_order_id": 36039293328,
+    "tp1_order_id": null,
+    "tp2_order_id": null
+  },
+  "IMXUSDT": {
+    "side": "SHORT",
+    "current_quantity": 40.0,
+    "entry_price": 0.495,
+    "sl_price": 0.5023299999999999,
+    "tp1_price": 0.48472,
+    "initial_sl_price": 0.5023299999999999,
+    "initial_quantity": 40.0,
+    "state": "initial",
+    "entry_timestamp": 1760822273.8546326,
+    "meta": {
+      "sl_order_id": 6803882836,
+      "tp1_order_id": null,
+      "scaling_plan": {
+        "max_adds": 5,
+        "adds_done": 0,
+        "qty_fractions": [
+          0.35,
+          0.25,
+          0.2,
+          0.12,
+          0.08
+        ],
+        "levels": [
+          0.4963,
+          0.4972,
+          0.4981,
+          0.4993,
+          0.5006
+        ],
+        "next_add_price": 0.4963
+      }
+    },
+    "symbol": "IMXUSDT",
+    "amount": 40.0,
+    "initial_amount": 40.0,
+    "sl_order_id": 6803882836,
+    "tp1_order_id": null,
+    "tp2_order_id": null
+  }
+}
